@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Md. Afsar Uddin 👋
 
-<!--
-**MdAfsarUddin/MdAfsarUddin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior .NET Full Stack Engineer with 5+ years of experience in ASP.NET Core, Blazor, REST API, SQL Server, and enterprise software development.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 Currently Working On
+- Healthcare ERP (HIS)
+- ACUCare
+- Language Discovery (Australian Remote Project)
+
+---
+
+## 💼 Experienced In
+- Microfinance ERP
+- Hospital Information Systems
+- Enterprise Software Solutions
+- REST API Development
+- Full Stack Web Development
+
+---
+
+## 🚀 Tech Stack
+- ASP.NET Core
+- Blazor
+- C#
+- SQL Server
+- Oracle
+- REST API
+- Entity Framework
+- JavaScript
+- HTML
+- CSS
+
+---
+
+## 🌍 Open To
+- Remote Opportunities
+- Europe Relocation
+- Full Stack Engineering Roles
